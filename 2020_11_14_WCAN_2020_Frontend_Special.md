@@ -7,7 +7,7 @@ https://wcan.jp/event/wcan2020-frontend.html
 
 ## メインセッション1「フロントエンドエンジニアのロードマップと学習法」
 
-ともすた合同会社 / 株式会社 H2O space たにぐち まことさん
+ともすた合同会社 / 株式会社 H2O space たにぐち まことさん  
 代表取締役
 
 [@seltzer](https://twitter.com/seltzer)
@@ -95,7 +95,7 @@ https://wcan.jp/event/wcan2020-frontend.html
 
 ## メインセッション2「マークアップを進化させるWAI-ARIAの基本」
 
-株式会社サイバーエージェント 桝田 草一さん
+株式会社サイバーエージェント 桝田 草一さん  
 メディア事業本部 技術横断室 / Developer Experts - Accessibility
 
 [@masuP9](https://twitter.com/masuP9)
@@ -153,7 +153,7 @@ https://www.dropbox.com/s/va38bk7wwwtuk0e/WCAN2020_frontend_LT_hasegawa.pdf?dl=0
 
 ## メインセッション3「モダンなCSS設計 - Vue.js/React時代のCSSの書き方とこれから -」
 
-株式会社ICS 海老江 優太さん
+株式会社ICS 海老江 優太さん  
 インタラクションデザイナー
 
 [@pino_ebiebi](https://twitter.com/pino_ebiebi)
@@ -174,7 +174,7 @@ https://xd.adobe.com/view/0f3c58c6-6c61-4c34-b51e-bc92d44ed325-5a6f/?fullscreen
 
 ## メインセッション4「VueもReactも使わないJamstack入門」
 
-株式会社ピクセルグリッド 中村 享介さん
+株式会社ピクセルグリッド 中村 享介さん  
 代表取締役／Jamstackエンジニア
 
 [@kyosuke](https://twitter.com/kyosuke)
@@ -264,8 +264,8 @@ https://xd.adobe.com/view/0f3c58c6-6c61-4c34-b51e-bc92d44ed325-5a6f/?fullscreen
 
 * 先週参加した「Front-End Study #1」とは打って変わって、今回はHTML/CSS/JavaScriptといった「従来からのフロントエンドの範囲」が中心の内容でした。
 * たにぐちさんのセッションはどういったステップで学べばよいかという内容ですが、こちらの立場としては初心者を教えていけばよいかという考え方にもつながっていく点で非常に参考となりました。
-  * ただその一方で別のステップを踏む事例も最近紹介されていました。
-    https://twitter.com/Olein_jp/status/1328153130303778816
+  * ただその一方で別のステップを踏む事例も最近紹介されていました。  
+    https://twitter.com/Olein_jp/status/1328153130303778816  
     マイクロソフトは最初にGitHubやa11yから入るとのことで、それぞれの観点として興味深いです。もちろんどちらが良いかは人それぞれです。
 * WAI-ARIAにはこれまで手を回せていなかったのですが、今回の桝田さんのセッションを機に少しずつ入れていこうかと考えています。
 * 海老江さんのセッションはCSSのコーディングをしていく上で参考にしていきたいと考えています。
