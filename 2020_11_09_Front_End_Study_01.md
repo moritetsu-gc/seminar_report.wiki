@@ -5,7 +5,7 @@
 
 https://forkwell.connpass.com/event/190313/
 
-進行：poteto4d氏 ( [@poteto4d](https://twitter.com/poteto4d) / LINE )
+進行：potato4d氏 ( [@potato4d](https://twitter.com/potato4d) / LINE )
 
 ## 基調講演「『フロントエンド領域』を再定義する」
 
@@ -125,8 +125,8 @@ https://docs.google.com/presentation/d/1w-fKrIEraOtqWIvUpj_wasevoymvWvEwnF3pKxGn
 
 * Firebase/Firestoreで実験したがリアルタイム性はいいが応答性が悪かった。どこで使うのが良いか(mizchi氏)
   * 単体のサイトとしては辛い共同編集ツールとしては便利(甲斐氏)
-  * プロトタイピング的なものは使う(poteto4d氏)
-  * 処理時間と滞在時間次第(poteto4d氏)
+  * プロトタイピング的なものは使う(potato4d氏)
+  * 処理時間と滞在時間次第(potato4d氏)
 * AWSではでかい管理画面でSPAばかり需要が上がっているがどうしている(mizchi氏)
   * マイクロサービスなのでそれを踏まえた管理画面をつくっている(西谷氏)
   * 細かい修正が毎日入って地味に変わり続けている
