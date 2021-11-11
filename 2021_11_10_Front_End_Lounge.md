@@ -27,7 +27,7 @@ https://speakerdeck.com/watilde/front-end-lounge-1
   * commiter：リリースまで
 * Upstream：最初の提案フェーズ
 
-###　意思判断する人を理解する
+### 意思判断する人を理解する
 * commiterが目指すもの → コスト減 / インパクト増
 * 小さな実績を積み重ねて信用を獲得するのに必要なスキル
   * ハードスキル
